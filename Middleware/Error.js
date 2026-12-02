@@ -19,7 +19,7 @@ export const errorMiddleware = (err, req, res, next) => {
   }
 
   if (err.name === "TokenExpiredError") {
-    const message = `Json Web Token is expired  , Try again.`;
+    const message = `Json Web Token is   expired  , Try again.`;
     err = new ErrorHandler(message, 400);
   }
 
