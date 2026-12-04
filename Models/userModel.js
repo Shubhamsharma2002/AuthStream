@@ -7,7 +7,7 @@ const userSchema = new mongoose.Schema(
     password: {
       type: String,
       minLength: [8, "  Password must have atleast 8 Character "],
-      maxLength: [32, "Password cannot have more than 32 Character"],
+      maxLength: [32, "  Password cannot have more than 32 Character"],
     },
     phone: String,
     accountVerified: { type: Boolean, default: false },
