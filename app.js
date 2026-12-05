@@ -5,9 +5,6 @@ import { ConnectDb } from "./Database/dbConnection.js";
 import ErrorHandler from "./Middleware/Error.js";
 
 const server = express();
-
-
-
 server.use(
     cors({
         origin: [process.env.FRONTEND_URL],
@@ -15,7 +12,6 @@ server.use(
         credentials: true,
     })
 );
-
 server.use(cookieParser());
 server.use(express.json());
 server.use(express.urlencoded({ extended: true }));
